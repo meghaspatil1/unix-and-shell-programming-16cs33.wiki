@@ -8,3 +8,5 @@ command description:
 -V :Print version information on standard output and exit successfully.
 -y :Display the NIS domain name.if a parameter is given(or-file name)then root can also set a new NIS domain.
 -h :Print a usage message and exit.
+![.png](C:\Users\Megha\OneDrive\Pictures\Screenshots)
+![.png](C:\Users\Megha\OneDrive\Pictures\Screenshots)
