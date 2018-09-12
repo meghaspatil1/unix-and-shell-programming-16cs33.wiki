@@ -9,4 +9,9 @@ command description:
 -y :Display the NIS domain name.if a parameter is given(or-file name)then root can also set a new NIS domain.
 -h :Print a usage message and exit.
 ![.png](C:\Users\Megha\OneDrive\Pictures\Screenshots)
+option I :address or ip address
+       s :short names
+       y :NIS/YP domain name 
+       V : version 
 ![.png](C:\Users\Megha\OneDrive\Pictures\Screenshots)
+option h :help the and print
